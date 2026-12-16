@@ -1,0 +1,22 @@
+# Secrets and credentials
+.iox_env
+*.key
+*.cert
+*.pem
+*.env
+logs/
+persist/
+
+# Machine-specific registration (holds this eisy's nsid and the developer email)
+server_entry.json
+
+# Local / runtime files
+.venv/
+__pycache__/
+*.pyc
+dist/
+.vscode/
+*.lock
+*.pid
+*.log
+*.tmp
